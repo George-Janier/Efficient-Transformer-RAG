@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What is Performer?",
+    "answer": "Performer is a Transformer architecture that approximates self-attention using kernel methods to reduce complexity."
+  },
+  {
+    "question": "What problem does Performer solve?",
+    "answer": "Performer reduces the quadratic complexity of self-attention in Transformers."
+  },
+  {
+    "question": "What is self-attention?",
+    "answer": "Self-attention allows a model to weigh the importance of different tokens in a sequence when making predictions."
+  },
+  {
+    "question": "What is Longformer?",
+    "answer": "Longformer is a Transformer model designed for long documents using sparse attention."
+  },
+  {
+    "question": "What is BigBird?",
+    "answer": "BigBird is a Transformer variant that uses sparse attention patterns for efficient long-sequence processing."
+  }
+]
